@@ -1,4 +1,8 @@
-# Yusuf Hamdi
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-night.png">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
+  <img alt="Hey, I’m Yusuf Hamdi" src="./banner-light.png" width="440">
+</picture>
 
 I’m an **Electronics and Communications Engineering student at Capital University** in Cairo, Egypt. Networking got me interested in IT. Now I’m exploring cloud computing, from the way traffic moves between networks to how applications run in containers.
 
